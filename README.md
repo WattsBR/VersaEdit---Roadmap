@@ -14,6 +14,10 @@ Abra uma sessão com esta pasta como workspace e solicite: “Atualize o VersaEd
 
 Módulos: visão geral, requisitos, versões, lotes, defeitos, aceitação, decisões, histórico e integrações. Os filtros são combináveis. Progresso de homologação = requisitos explicitamente homologados / requisitos originais; desconhecidos não são considerados concluídos. Implementação parcial não conta como completa. Registrar autorização não executa ações em projetos externos.
 
+## Versão publicada (somente leitura)
+
+O roadmap pode ser consultado no navegador em https://wattsbr.github.io/VersaEdit---Roadmap/ (GitHub Pages, branch main). Fora de 127.0.0.1, a página lê `data/roadmap.json` e esconde os botões de edição, importação, backup e restauração; Exportar JSON continua disponível. As edições continuam sendo feitas pelo servidor local e chegam à versão publicada com commit e push.
+
 ## Fontes e limites
 
 - Backlog consolidado do VersaEdit.docx, 19/10/2026: lido diretamente da pasta docs do projeto, sem alterações.
